@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bhwu3ko6ptgg2"]
 
-[ext_resource type="Script" uid="uid://dqgj561l5cgfr" path="res://editor/sample_editorscript/sample_editorscript_gui.gd" id="1_y7qme"]
+[ext_resource type="Script" uid="uid://dqgj561l5cgfr" path="res://sample_editor_script/sample_editor_script_gui.gd" id="1_y7qme"]
 
 [node name="SampleEditorScriptGUI" type="Control" unique_id=144660286]
 layout_mode = 3

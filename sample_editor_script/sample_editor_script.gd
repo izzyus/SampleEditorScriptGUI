@@ -4,7 +4,7 @@ class_name SampleEditorScript
 extends EditorScript
 
 ## The graphical user interface scene that is going to be shown in the editor script window.
-const GUI_SCENE: PackedScene = preload("./sample_editorscript_gui.tscn")
+const GUI_SCENE: PackedScene = preload("./sample_editor_script_gui.tscn")
 ## The default size of the editor script window.
 const WINDOW_DEFAULT_SIZE: Vector2 = Vector2(300, 500)
 
