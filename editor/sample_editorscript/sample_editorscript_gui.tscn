@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bhwu3ko6ptgg2"]
+
+[ext_resource type="Script" uid="uid://dqgj561l5cgfr" path="res://editor/sample_editorscript/sample_editorscript_gui.gd" id="1_y7qme"]
+
+[node name="SampleEditorScriptGUI" type="Control" unique_id=144660286]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y7qme")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=77689561]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CenterContainer" unique_id=1423502022]
+layout_mode = 2
+text = "Sample Editor Script"
